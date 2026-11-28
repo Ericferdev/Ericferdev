@@ -1,4 +1,4 @@
-# Olá! Eu sou Eric 
+# Olá, sou Eric
 
 ### Desenvolvedor Full Stack em formação
 
@@ -11,19 +11,19 @@ Estou construindo minha base em desenvolvimento web e transformando meus estudos
   <img src="https://img.shields.io/badge/CSS3-Estudando-1572B6?style=flat-square&logo=css3&logoColor=fff" alt="CSS3" />
 </p>
 
-## 👨‍💻 Sobre mim
+## Sobre mim
 
-- 📚 Em formação na **Escola do Futuro** e na **DIO**
-- 🏅 **26 certificados** em cursos e atividades de aprendizagem
-- 🧩 Estudando **JavaScript, TypeScript, HTML e CSS**
-- 🔌 Tenho interesse em **APIs** e **cibersegurança**
-- 🌱 Compartilho aqui projetos, estudos e minha evolução
+- Em formação na **Escola do Futuro** e na **DIO**
+- **26 certificados concluídos na plataforma DIO**
+- Estudando **JavaScript, TypeScript, HTML e CSS**
+- Tenho interesse em **APIs** e **cibersegurança**
+- Compartilho aqui projetos, estudos e minha evolução
 
-## 🔎 Áreas de interesse
+## Áreas de interesse
 
 Quero aprender a desenvolver aplicações web completas, conectar interfaces a APIs e entender como proteger sistemas e informações. Estou ampliando meus conhecimentos em cibersegurança junto com minha formação em desenvolvimento.
 
-## 📌 Neste GitHub
+## Neste GitHub
 
 Este perfil reúne projetos de estudo, desafios e experimentos que fazem parte da minha jornada como desenvolvedor Full Stack em formação.
 
