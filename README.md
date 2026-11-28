@@ -1,4 +1,4 @@
-# Olá! Eu sou Eric 👋
+# Olá! Eu sou Eric 
 
 ### Desenvolvedor Full Stack em formação
 
