@@ -2,7 +2,7 @@
 
 ### Desenvolvedor Full Stack em formação
 
-Estou construindo minha base em desenvolvimento web e buscando transformar aprendizado em projetos práticos. Gosto de entender como as aplicações funcionam de ponta a ponta — da interface à comunicação com serviços.
+Estou construindo minha base em desenvolvimento web e transformando meus estudos em prática. Tenho interesse em criar aplicações de ponta a ponta, da interface à integração com serviços.
 
 <p>
   <img src="https://img.shields.io/badge/JavaScript-Estudando-F7DF1E?style=flat-square&logo=javascript&logoColor=111" alt="JavaScript" />
@@ -15,20 +15,20 @@ Estou construindo minha base em desenvolvimento web e buscando transformar apren
 
 - 📚 Em formação na **Escola do Futuro** e na **DIO**
 - 🏅 **26 certificados** em cursos e atividades de aprendizagem
-- 🧩 Desenvolvendo habilidades com **JavaScript, TypeScript, HTML e CSS**
-- 🔌 Tenho curiosidade sobre **integração de APIs** e a construção de aplicações mais seguras
-- 🌱 Uso este espaço para compartilhar projetos, estudos e minha evolução
+- 🧩 Estudando **JavaScript, TypeScript, HTML e CSS**
+- 🔌 Tenho interesse em **APIs** e **cibersegurança**
+- 🌱 Compartilho aqui projetos, estudos e minha evolução
 
-## 🧭 O que estou explorando
+## 🔎 Áreas de interesse
 
-Quero aprender a criar experiências web completas, conectando interfaces a serviços e aplicando boas práticas de desenvolvimento. Também estou ampliando meus conhecimentos em proteção de aplicações e segurança digital.
+Quero aprender a desenvolver aplicações web completas, conectar interfaces a APIs e entender como proteger sistemas e informações. Estou ampliando meus conhecimentos em cibersegurança junto com minha formação em desenvolvimento.
 
 ## 📌 Neste GitHub
 
-Aqui você encontrará projetos de estudo, desafios e experimentos que registram minha jornada como desenvolvedor. Cada repositório representa uma oportunidade de praticar, aprender e melhorar.
+Este perfil reúne projetos de estudo, desafios e experimentos que fazem parte da minha jornada como desenvolvedor Full Stack em formação.
 
 ---
 
 <p align="center">
-  <i>Aprendizado contínuo, prática constante e evolução projeto a projeto.</i>
+  <i>Aprendizado contínuo e prática, projeto a projeto.</i>
 </p>
