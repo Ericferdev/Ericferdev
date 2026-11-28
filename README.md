@@ -3,23 +3,21 @@
 </div>
 
 <div align="center">
-  <h1>Olá, sou Eric</h1>
-  <p><strong>Desenvolvedor Full Stack em formação</strong></p>
-  <p>Aprendendo a criar aplicações web completas, da interface à integração com serviços.</p>
+  <img src="https://readme-typing-svg.demolab.com/?font=Fira+Code&amp;size=18&amp;duration=2800&amp;pause=900&amp;color=7DD3FC&amp;center=true&amp;vCenter=true&amp;width=820&amp;height=48&amp;lines=Explorando+APIs+e+ciberseguran%C3%A7a;Construindo+projetos+web;Aprendendo+tecnologias+Full+Stack" alt="Texto animado: explorando APIs e cibersegurança, construindo projetos web e aprendendo tecnologias Full Stack" />
 </div>
 
 <div align="center">
-  <img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=111" alt="JavaScript" />
-  <img src="https://img.shields.io/badge/TypeScript-3178C6?style=for-the-badge&logo=typescript&logoColor=fff" alt="TypeScript" />
-  <img src="https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=fff" alt="HTML5" />
-  <img src="https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=fff" alt="CSS3" />
+  <img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&amp;logo=javascript&amp;logoColor=111" alt="JavaScript" />
+  <img src="https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&amp;logo=typescript&amp;logoColor=fff" alt="TypeScript" />
+  <img src="https://img.shields.io/badge/HTML5-E34F26?style=flat-square&amp;logo=html5&amp;logoColor=fff" alt="HTML5" />
+  <img src="https://img.shields.io/badge/CSS3-1572B6?style=flat-square&amp;logo=css3&amp;logoColor=fff" alt="CSS3" />
 </div>
 
 ---
 
 ## Perfil
 
-Estou desenvolvendo minhas habilidades em tecnologias web e transformando o aprendizado em projetos práticos. Meu objetivo é evoluir na criação de aplicações Full Stack e compreender como seus diferentes componentes se conectam.
+Desenvolvedor Full Stack em formação, desenvolvendo habilidades em tecnologias web e transformando o aprendizado em projetos práticos. Meu objetivo é evoluir na criação de aplicações completas e entender como seus diferentes componentes se conectam.
 
 ## Formação
 
@@ -28,16 +26,11 @@ Estou desenvolvendo minhas habilidades em tecnologias web e transformando o apre
 | **Escola do Futuro** | Formação em desenvolvimento |
 | **DIO** | 26 certificados na plataforma |
 
-## Tecnologias
+## Em estudo
 
-- **JavaScript**
-- **TypeScript**
-- **HTML**
-- **CSS**
+**JavaScript · TypeScript · HTML · CSS**
 
-## Interesses
-
-Tenho interesse em **APIs**, integração entre aplicações e **cibersegurança**. Quero aprender a desenvolver soluções web funcionais e entender melhor como proteger sistemas e informações.
+Tenho interesse em **APIs**, integração entre aplicações e **cibersegurança**. Quero criar soluções web funcionais e aprender boas práticas para proteger sistemas e informações.
 
 ## Projetos e estudos
 
