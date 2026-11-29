@@ -24,7 +24,7 @@ Estou construindo minha base em desenvolvimento web e transformando o aprendizad
 | Instituição | Percurso |
 |:--|:--|
 | **Escola do Futuro** | Formação em desenvolvimento |
-| **DIO** | 26 certificados na plataforma |
+| **DIO** | 31 certificados na plataforma ([ver portfólio](./certificados-dio/README.md)) |
 
 ## Em estudo
 
